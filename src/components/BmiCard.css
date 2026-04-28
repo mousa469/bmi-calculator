@@ -1,0 +1,29 @@
+.bmiCard {
+  width: 350px;
+  background-color: #ffff;
+}
+
+.title {
+  transition: all 0.4s;
+}
+
+.title:hover {
+  scale: 1.1;
+}
+
+.input {
+  border: 1px solid rgba(128, 128, 128, 0.59);
+  outline: none;
+}
+
+.input:hover {
+  border: 1px solid #3b82f6;
+}
+.input:focus {
+  border: 2px solid #3b82f6;
+}
+
+.scale:hover {
+  scale: 1.02;
+  transition: 0.3s ease;
+}

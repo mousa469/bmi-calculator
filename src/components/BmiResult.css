@@ -1,0 +1,24 @@
+.result {
+  transition: all 0.3s ease;
+}
+
+.result:hover {
+  scale: 1.1;
+}
+
+.scale {
+  transition: all 0.3 ease;
+}
+
+.scale:hover {
+  scale: 1.05;
+}
+
+.result-container {
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/* #ebb207  over weight */
+/* #f04343 obese */
+/* #21c45d normal weight */
+/* #0d6dfc under weight */
